@@ -14,12 +14,6 @@ the final balance check fails and the transaction rolls back. Network fees may s
 > authority can choose a different message. See [the security boundaries](./SECURITY.md).
 > No wallet, token, API key or hosted service is needed to try the compiler.
 
-**Nuvrin token (Solana)** | [Pump.fun](https://pump.fun/coin/9Tt52d5fF4ognn88hRXKAA9hhGZai1n9NBWUWd8Epump)
-
-Mint address: `9Tt52d5fF4ognn88hRXKAA9hhGZai1n9NBWUWd8Epump`
-
-The SDK works without the token.
-
 ## Local setup
 
 Run `npm ci --ignore-scripts` and `npm run build` in this directory. Use `node dist/cli.js` for the CLI.
